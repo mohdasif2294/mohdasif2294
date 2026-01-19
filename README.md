@@ -1,4 +1,4 @@
-# Mohammad Asif | Lead Software Engineer 👋
+# Hi, I am Asif 👋
 
 <p align="left">
 <a href="https://linkedin.com/in/mohdasif2294" target="blank">
