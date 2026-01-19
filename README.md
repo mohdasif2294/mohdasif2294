@@ -16,7 +16,7 @@ I specialize in building high-performance distributed systems and scalable platf
 - **Languages:** `Go`, `Python`, `Node.js`, `JavaScript`.
 - **Infrastructure:** `K8s`, `Docker`, `AWS`, `Azure`, `Kafka`, `Redis`, `Nginx`.
 - **Databases:** `PostgreSQL`, `MySQL`, `MongoDB`.
-- **Leadership:** Led teams of 15+, mentored 10+ developers, and architected 0-1 and 1-10 products.
+- *Leadership:** Led teams of 15+, mentored 10+ developers, and architected products through **0-1**, **1-10**, and **10-100** scale journeys.
 
 ---
 
